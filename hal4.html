@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dinner RSVP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+
+    /* BACKGROUND */
+    background-color: #e9c6cd;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 20px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* ANIMASI MASUK */
+    animation: fadeBlur 1s ease;
+}
+
+/* ANIMASI PAGE */
+@keyframes fadeBlur {
+    from {
+        opacity: 0;
+        filter: blur(10px);
+        transform: scale(1.05);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: scale(1);
+    }
+}
+
+/* WRAPPER */
+.card-wrapper {
+    position: relative;
+    margin-top: 80px;
+}
+
+/* RENDA */
+.lace {
+    position: absolute;
+    top: -35px;
+    left: -35px;
+    width: 670px;
+    height: 370px;
+    z-index: 0;
+}
+
+/* CARD */
+.card {
+    position: relative;
+    width: 600px;
+    height: 300px;
+    background: #f5efe6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    box-shadow: 0 0 0 10px #f5efe6, 0 0 0 16px #ffffff;
+    z-index: 1;
+}
+
+/* TEXT */
+.text {
+    width: 80%;
+}
+
+.small {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+}
+
+.bold {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.attendance {
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+}
+
+/* LINK */
+.link {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.link a {
+    text-decoration: none;
+    color: black;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.link a:hover {
+    color: #a06c78;
+    transform: scale(1.08);
+    text-shadow: 0 0 8px rgba(160,108,120,0.5);
+}
+
+/* CLICK EFFECT */
+.link a:active {
+    transform: scale(0.95);
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 40px;
+    width: 100%;
+    background-color: #c7c7d4;
+    text-align: center;
+    padding: 15px;
+    font-family: 'Comic Neue', cursive;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card-wrapper">
+
+    <!-- RENDA -->
+    <svg class="lace" viewBox="0 0 670 370">
+        <ellipse 
+            cx="335" 
+            cy="185" 
+            rx="310" 
+            ry="160"
+            fill="none"
+            stroke="white"
+            stroke-width="14"
+            stroke-linecap="round"
+            stroke-dasharray="0 18"
+        />
+    </svg>
+
+    <!-- CARD -->
+    <div class="card">
+        <div class="text">
+            <div class="small">Don't</div>
+            <div class="script">Forget To</div>
+            <div class="bold">Confirm Your</div>
+            <div class="attendance">Attendance!</div>
+
+            <div class="link">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSehuPjsVYbFbB-NgCIjca5kS42O1SX-P7h3I7dx75fR-L3lOw/viewform?usp=publish-editor" target="_blank">
+                    Fill This Google Form
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    we would love to have you at our dinner. your presence will complete the night!
+</div>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Halaman 3</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+/* BLUR TRANSITION */
+body.transitioning {
+  filter: blur(10px);
+  opacity: 0;
+  transform: scale(1.02);
+  transition: all 0.6s ease;
+}
+
+/* SECTION */
+.section4 {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #f3cfd6, #f7f3f4);
+}
+
+/* TIME */
+.time {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.time h3 {
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.time-line {
+  display: inline-block;
+  border-bottom: 2px solid black;
+  padding-bottom: 5px;
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+/* CONTAINER */
+.container {
+  width: 85%;
+  max-width: 1000px;
+}
+
+/* BAWAH */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+/* KIRI */
+.left h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  margin: 0;
+}
+
+.left p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.left span {
+  font-size: 16px;
+}
+
+/* DRESS BOX */
+.dress-box {
+  background: #cfd3e6;
+  padding: 30px 60px;
+  position: relative;
+  max-width: 380px;
+}
+
+/* PANAH */
+.dress-box::before {
+  content: "";
+  position: absolute;
+  left: -60px;
+  top: 0;
+  border-top: 60px solid transparent;
+  border-bottom: 60px solid transparent;
+  border-right: 60px solid #cfd3e6;
+}
+
+/* TEXT */
+.dress-small {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.dress-big {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+/* BUTTON */
+.next-btn {
+  margin: 60px auto 0;
+  display: block;
+  background: #e8b9c8;
+  padding: 12px 30px;
+  border-radius: 25px;
+  width: fit-content;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+
+.next-btn:hover {
+  transform: scale(1.05);
+}
+
+.next-btn:active {
+  transform: scale(0.95);
+}
+</style>
+</head>
+
+<body>
+
+<div class="section4">
+  <div class="container">
+
+    <!-- TIME -->
+    <div class="time">
+      <h3>TIME:</h3>
+      <div class="time-line">07.00 P.M. - END</div>
+    </div>
+
+    <!-- BAWAH -->
+    <div class="bottom">
+
+      <div class="left">
+        <h1>Dinner Party</h1>
+        <p>Countdown To an<br>Unforgettable Evening</p>
+        <span>August 28, 2026</span>
+      </div>
+
+      <div class="dress-box">
+        <div class="dress-small">Dress code:</div>
+        <div class="dress-big">Casual To</div>
+        <div class="dress-big">Black Tie</div>
+      </div>
+
+    </div>
+
+    <!-- NEXT PAGE -->
+    <a href="hal4.html" class="next-btn" onclick="nextPage(event)">
+      Next Page
+    </a>
+
+  </div>
+</div>
+
+<script>
+function nextPage(e) {
+  e.preventDefault();
+
+  const target = e.currentTarget.getAttribute("href");
+
+  document.body.classList.add("transitioning");
+
+  setTimeout(() => {
+    window.location.href = target;
+  }, 500);
+}
+</script>
+
+</body>
+</html>

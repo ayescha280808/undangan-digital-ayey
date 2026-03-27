@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body {
+  margin: 0;
+  background: #e6c6cc;
+  font-family: 'Playfair Display', serif;
+}
+
+/* SECTION */
+.section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PEMBATAS */
+.divider {
+  width: 100%;
+  height: 18px;
+  background: #e9d5d9;
+}
+
+/* ANIMASI SCROLL */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  filter: blur(10px);
+  transition: all 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+/* ================= ATAS ================= */
+.top-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.top-section .wrapper {
+  display: flex;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(60px);
+  filter: blur(8px);
+  animation: smoothEnter 1.3s ease forwards;
+}
+
+@keyframes smoothEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.card-container { perspective: 1000px; }
+
+.card {
+  width: 220px;
+  height: 280px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  position: relative;
+  transform-style: preserve-3d;
+  animation: openCard 1.5s ease forwards;
+}
+
+@keyframes openCard {
+  0% { transform: rotateX(90deg); opacity: 0; }
+  60% { opacity: 1; }
+  100% { transform: rotateX(0deg); }
+}
+
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.small { font-size: 13px; }
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+}
+
+.line {
+  width: 80%;
+  height: 1px;
+  background: black;
+  margin: 10px auto;
+}
+
+.brand {
+  font-family: 'Great Vibes', cursive;
+  font-size: 26px;
+}
+
+.decor {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #d8a3ad;
+  letter-spacing: 5px;
+}
+
+.mini-text {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.5;
+}
+
+/* SIDE */
+.side {
+  background: #f3f3f3;
+  padding: 25px 18px;
+  margin-left: 20px;
+  width: 110px;
+  text-align: center;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.side h2 {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.side i {
+  font-family: 'Great Vibes', cursive;
+  font-size: 20px;
+}
+
+/* BUTTON */
+.music-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #d0d3d8;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.music-btn:hover {
+  transform: scale(1.05);
+}
+
+#music {
+  display: none;
+  margin-top: 10px;
+  opacity: 0;
+  transition: 1s;
+}
+
+/* ================= BAWAH ================= */
+.content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  transform: scale(1.1);
+}
+
+.photo-card {
+  background: #f2f2f2;
+  padding: 12px 12px 30px 12px;
+  transform: rotate(-3deg);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.photo-card img {
+  width: 260px;
+}
+
+.text-area {
+  position: relative;
+  width: 380px;
+}
+
+.oval-bg {
+  position: absolute;
+  width: 420px;
+  height: 260px;
+  background: #efefef;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.text-content {
+  position: relative;
+  padding: 40px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 260px;
+}
+
+.text-content p {
+  font-size: 22px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.map-btn {
+  position: absolute;
+  right: 20px;
+  bottom: -10px;
+  background: #cfd3dd;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  text-decoration: none;
+  color: black;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ATAS -->
+<div class="section">
+  <div class="top-section">
+
+    <div class="wrapper">
+
+      <div class="card-container">
+        <div class="card">
+          <div class="card-content">
+            <div class="small">Please Join Us For A</div>
+            <div class="title">Dinner Party</div>
+            <div class="line"></div>
+            <div class="brand">Lumiere Table</div>
+
+            <div class="decor">✿ ❦ ✿</div>
+
+            <div class="mini-text">
+              An evening filled with warmth, laughter,<br>
+              and beautifully shared moments ✨
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="side">
+          <h2>DONT</h2>
+          <h2><i>Miss</i></h2>
+          <h2>THE</h2>
+          <h2><i>Date</i></h2>
+        </div>
+
+        <div class="music-btn" onclick="playMusic()">
+          Click Here To The Music
+        </div>
+
+        <div id="music">
+          <iframe width="180" height="110"
+          src="https://www.youtube.com/embed/-BjZmE2gtdo?enablejsapi=1"
+          frameborder="0"
+          allow="autoplay">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- PEMBATAS -->
+<div class="divider"></div>
+
+<!-- HALAMAN BAWAH -->
+<div class="section reveal">
+  <div class="content">
+
+    <div class="photo-card">
+      <img src="https://www.dreamdates.co.id/images/courses/course-2.jpg">
+    </div>
+
+    <div class="text-area">
+      <div class="oval-bg"></div>
+
+      <div class="text-content">
+        <p>
+          We'd love to have you at our dinner night at dream dates, 
+          a little gathering meant to celebrate togetherness.
+        </p>
+
+        <a href="https://share.google/uXCWhlUWSj4CsGLvw" target="_blank" class="map-btn">
+          Click The Underline Text To See The Map
+        </a>
+
+        <!-- NEXT PAGE -->
+        <div class="next-page" onclick="scrollNext()">
+          <a href="hal3.html" class="tap-btn">
+    Next Page !
+  </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function playMusic() {
+  let music = document.getElementById("music");
+  music.style.display = "block";
+
+  setTimeout(() => {
+    music.style.opacity = "1";
+  }, 50);
+
+  let iframe = music.querySelector("iframe");
+  iframe.src += "&autoplay=1";
+}
+
+/* SCROLL NEXT */
+function scrollNext() {
+  window.scrollBy({
+    top: window.innerHeight,
+    behavior: "smooth"
+  });
+}
+
+/* SCROLL ANIMATION */
+const reveals = document.querySelectorAll('.reveal');
+
+window.addEventListener('scroll', () => {
+  reveals.forEach(el => {
+    const elementTop = el.getBoundingClientRect().top;
+    if (elementTop < window.innerHeight - 100) {
+      el.classList.add('active');
+    }
+  });
+});
+</script>
+<style>
+  .next-page {
+  display: block;
+  margin: 50px auto 0; /* auto = center */
+  width: fit-content;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.next-page::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: black;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+.next-page:hover::after {
+  width: 60%;
+  margin: 5px auto 0;
+}
+</style>
+
+</body>
+</html>
